@@ -1,0 +1,5 @@
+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
+
+
+
+reg query "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services" /v fDisableClip
