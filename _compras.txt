@@ -1,0 +1,76 @@
+1. Julio
+2. Franklin
+3. Ariely
+4. Tiago
+5. Samanta
+6. Fabiana
+7. Guilherme
+8. Nicolle
+
+
+TECNOLOGIA
+ESTOQUE
+FLEXIBILIDADE
+LOGÍSTICA
+
+
+- Reunião inicial individual
+- Processos em atraso e rotina (2 em 2)
+- Como vêm o que é deles, e o que está precisando de tratamento especial?
+
+
+- Reunião diária (manhã: enroscado?)
+- Reunião diária (tarde: hora extra?)
+
+
+- Orçamentos de Fornecedores: Produto do sistema deles, Preço, IPI, Frete
+- Anexos: Preenchem automaticamente a prévia do Mapa de Equalização
+- Identificar compras com possibilidade de estoque + sistema indicar necessidade de reposição, criando prévia de RM automaticamente
+
+
+- Procedimento flexível: Seguir fluxos diferentes, de acordo com a categoria e valor do produto
+- Categorizar produtos
+- Produtos com autorização para estoques
+- Autorização para uso de cartão corporativo
+
+
+- Remodelar a responsabilidade dos departamentos dentro da cadeia: (requisitante, almoxarifado, compras, fiscal, logística, financeiro)
+
+
+- Sistemas
+  Forçar especificação por parte do requisitante (características suficientes para a compra)
+  Forçar explicação do material requisitado (para o liberador)
+
+
+- Compras BDI (EXPRESS): (terá comprador na obra?)
+  Locais, diretas, passando apenas por política de Compliance, aprovação de cliente e comprovação do repasse ao cliente (sistema exibir em tela específica)
+
+
+
+
+** Compliance: Partes relacionadas.
+
+
+
+
+Bruno Amaral
+BAMA
+257
+
+
+
+** Qualidade de atendimento: Número de processos erradosl
+
+
+
+
+** Fase de cotação: subir arquivos dos fornecedores, conferindo impostos. Pedido precisa contemplar corretamente os destaques, em campos próprios.
+
+
+
+
+
+
+
+
+
